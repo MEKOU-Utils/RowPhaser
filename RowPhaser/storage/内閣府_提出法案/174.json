@@ -1,0 +1,48 @@
+{
+  "gemini_review": {
+    "error": "Gemini Error: {\"code\":429,\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"12s\"}],\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 12.03962586s.\",\"status\":\"RESOURCE_EXHAUSTED\"}"
+  },
+  "group_id": "174",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "内閣官房副長官の定数が3人から4人に増加",
+          "国家戦略局の設置",
+          "内閣総理大臣補佐官の定数が5人以内から10人以内に増加",
+          "内閣政務参事の設置",
+          "内閣政務調査官の設置"
+        ],
+        "effects": [
+          "内閣官房の機能強化",
+          "政策立案・執行の効率化",
+          "国民への政策の届きわたりの向上"
+        ],
+        "purpose": "内閣官房の組織に関する改正"
+      },
+      {
+        "changes": [
+          "第十九条から二十四条までに定めるもののほか、会議の組織及び運営その他会議に関し必要な事項は、政令で定める。",
+          "税制調査会（以下この条において「調査会」という。）は、内閣総理大臣の諮問に応じ、租税制度に関する事項について調査審議する。",
+          "第四十条 本府に、北方対策本部及び金融危機対応会議を置く。",
+          "第十四条第一項の大臣政務官は、その委員会の委員長を助け、命を受けて政務を処理する。"
+        ],
+        "function": "租税制度に関する事項について調査審議する",
+        "organization": "内閣総理大臣",
+        "purpose": "行政刷新会議について"
+      },
+      {
+        "id": "answer-1",
+        "title": "質問への答えの内容"
+      },
+      {
+        "changes": [
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      }
+    ]
+  }
+}

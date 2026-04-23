@@ -1,0 +1,53 @@
+{
+  "gemini_review": {
+    "error": "error sending request for url (https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyAYJ_9yDzXX7cqjKRYBnvZnp3Rs13l_TgA)"
+  },
+  "group_id": "171",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "特別の部隊による海賊対処行動を行わせることができる",
+          "弾道ミサイル等に対する破壊措置を行わせることができる"
+        ],
+        "laws": [
+          {
+            "article": "第二条第四号に係る海賊行為",
+            "name": "海賊行為の処罰及び対処に関する法律案"
+          },
+          {
+            "article": "第十一条",
+            "name": "刑事収容施設及び被収容者等の処遇に関する法律等の特例"
+          }
+        ],
+        "purpose": "海賊行為の処罰及び対処に関する法律案"
+      },
+      {
+        "changes": [
+          "委託事務従事者には、第七項又は第八項の規定に違反し、前項の規定により特定刑事施設の長が示した事項に違反し又は委託事務に関して他の法律の規定に違反した場合における、委託事務従事者の不正行為について",
+          "受託者が第三項第三号イからハまでのいずれかに該当する者を委託事務に従事させてはならないこと"
+        ],
+        "enforcement_date": "猩日本 剋を股ヒールさい",
+        "penalties": "猩安の发れたを勓佰で論い宿でいを代します",
+        "purpose": "委託事項に係る医療等の適正な実施について"
+      },
+      {
+        "changes": [
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "法務大臣は、公共サービス実施民間事業者によるときは、第二十条第一項の契約を解除することができる。",
+          "特定業務の実施に関し必要な事項は、法務省令で定める。"
+        ],
+        "enforcement_date": "なし",
+        "penalties": "なし",
+        "purpose": "停止を命じた特定業務の内容及びその期間を官民競争入札等監理委員会に通知すること"
+      }
+    ]
+  }
+}

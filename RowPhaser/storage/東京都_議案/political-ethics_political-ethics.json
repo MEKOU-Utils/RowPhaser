@@ -1,0 +1,32 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "error sending request for url (https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyAYJ_9yDzXX7cqjKRYBnvZnp3Rs13l_TgA)"
+  },
+  "group_id": "political-ethics_political-ethics",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "議員の責務と倫理規準が定められる",
+          "審査会の設置と運営が規定される"
+        ],
+        "enforcement_date": "この条例は、東京都議会が定める日から施行される。",
+        "penalties": "不正行為や倫理違反により、刑事上の責任が負われる",
+        "purpose": "東京都議会議員の政治倫理に関する条例は、都民の利益を優先し、政治活動における倫理と責任を確立することを目的とする。"
+      },
+      {
+        "changes": [
+          "議長は、審査の結果について議会運営委員会に報告するものとする。",
+          "議員が名誉の回復を求めた場合、議長は当該議員の名誉を回復するための措置を講ずることができる。",
+          "審査会は、必要な事項について定めることができる。",
+          "この条例の施行からおおむね4年ごとに、この条例の内容について検討を行う。"
+        ],
+        "enforcement_date": "令和7年7月22日",
+        "penalties": "議員が秘密を漏らした場合、処分される。",
+        "purpose": "審査会の運営に係る条例"
+      }
+    ],
+    "total_chunks": 2
+  }
+}

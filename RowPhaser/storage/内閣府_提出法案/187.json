@@ -1,0 +1,51 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "Gemini API Error: {\"code\":429,\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"31s\"}],\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 31.594399028s.\",\"status\":\"RESOURCE_EXHAUSTED\"}"
+  },
+  "group_id": "187",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "社会保険労務士法（昭和四十三年法律第八十九号）・・・・・・・・・・・・・・ ・・・・・・・・・・・ ・・ ・・ ・・ ・・ ・１",
+          "女性の職業生活における活躍の推進に関する法律案新旧対照表 ○ ○ ○ 正 案 二 十 一～ 三 十 三 （略）",
+          "地域再生基本方針"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "地方公共団体が第四項第五号に規定する事業が記載された地域再生計画について第一項の規定による認定の申請をする場合",
+          "構造改革特別区域法第四条第七項に規定する意見の概要を添付しなければならない。",
+          "内閣総理大臣は、第十項の認定をしたときは、遅滞なく、その旨を公示しなければならない。",
+          "関係行政機関の長は、内閣総理大臣が前項の処理期間中に第十五項の認定に関する処分を行うことができるよう、速やかに、同条第十二項の同意について同意又は不同意の旨を通知しなければならない。"
+        ],
+        "changesExplanation": "地方公共団体が第四項第五号に規定する事業が記載された地域再生計画について第一項の規定による認定の申請をする場合、構造改革特別区域法第四条第七項に規定する意見の概要を添付しなければならない。内閣総理大臣は、第十項の認定をしたときは、遅滞なく、その旨を公示しなければならない。関係行政機関の長は、内閣総理大臣が前項の処理期間中に第十五項の認定に関する処分を行うことができるよう、速やかに、同条第十二項の同意について同意又は不同意の旨を通知しなければならない。",
+        "changesExplanation2": "地方公共団体は、第五条第一項の規定による認定の申請をしたときは、その変更後のものについて別表の中欄に掲げる大臣にその写しを送付するものとする。",
+        "purpose": "地方公共団体は、単独で又は共同して、地域再生基本方針に基づく地域再生計画を作成し、内閣総理大臣の認定を申請することができる。"
+      },
+      {
+        "changes": [
+          " ",
+          " "
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "内閣総理大臣及び関係行政機関の長は、職員の派遣について、あっせんを求めることができる。",
+          "地域再生計画の作成若しくは変更又は職員の派遣の要請において、内閣総理大臣に対し、内閣府令で定めるところにより、必要な支援や情報の公表を求めることができる。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "地方公共団体の長は、地域再生を図るために行う事業に関して、内閣総理大臣に対し、必要な支援や情報の公表を求めることができる。"
+      }
+    ],
+    "total_chunks": 4
+  }
+}

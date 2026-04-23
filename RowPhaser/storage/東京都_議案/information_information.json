@@ -1,0 +1,34 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "Gemini API Error: {\"code\":429,\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"52s\"}],\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\nPlease retry in 52.767206619s.\",\"status\":\"RESOURCE_EXHAUSTED\"}"
+  },
+  "group_id": "information_information",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "障壁となるような社会における事物、制度、慣行、観念その他一切のものを改善すること。",
+          "先端的な技術をはじめとする情報通信技術を活用し、障害者が必要な情報を取得し利用し並びに円滑に意思疎通を行うことができるようにすること。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "全ての障害者が、社会を構成する一員としてあらゆる分野の活動 に 参加するための情報を取得し及び利用し並びに円滑に意思疎通を図ることができるようにすること。"
+      },
+      {
+        "changes": [
+          "障害者の自立した日常生活と社会生活を営むために必要な分野において、障害者がその必要とする情報を十分に取得し及び利用するための措置",
+          "事業者への支援",
+          "学校における支援",
+          "調査研究等",
+          "災害時等における措置",
+          "財政上の措置"
+        ],
+        "enforcement_date": "　令和七年　7月一日　から施行する",
+        "penalties": "なし",
+        "purpose": "障害者による情報の取得及び利用並びに円滑な意思疎通を確保すること"
+      }
+    ],
+    "total_chunks": 2
+  }
+}

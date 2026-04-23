@@ -1,0 +1,333 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "error sending request for url (https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyAYJ_9yDzXX7cqjKRYBnvZnp3Rs13l_TgA)"
+  },
+  "group_id": "210",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "勤勉手当の基準日について規定",
+          "勤勉手当の額について規定"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "一般職の職員の給与に関する法律等の一部を改正する法律案"
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          " ",
+          " "
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": " "
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "この表は、機器の運転操作、庁舎の監視その他の庁務及びこれらに準ずる業務に従事する職員で人事院規則 で定めるものに適用する。"
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          " ",
+          " ",
+          " "
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": " "
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "241,300 240,100 238,900 237,700 236,500 285,900 284,700 283,600 282,400 281,000 333,100 331,700 330,000 328,600 327,000 382,200 380,500 378,500 376,400 374,300",
+          "402,500 401,300 400,300 399,300 398,200 428,000 427,300 426,300 425,100 423,800 422,500 449,800 449,100 448,300 447,700 447,000 446,400",
+          "476,500 476,200 475,800 475,400 475,000"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "再任用職員以外の職員"
+      },
+      {
+        "changes": [
+          "２級の１号俸を受ける職員のうち、新たにこの表の適用を受けることとなつた職員で人事院規則で定め るものの俸給月額は、この表の額にかかわらず、217,800円とする。",
+          "２級の１号俸を受ける職員のうち、新たにこの表の適用を受けることとなつた職員で人事院規則で定め るものの俸給月額は、この表の額にかかわらず、214,400円とする。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "この表は、検察庁、公安調査庁、少年院、海上保安庁等に勤務する職員で人事院規則で定めるものに適用する。"
+      },
+      {
+        "changes": [
+          "再任用職員以外の職員の俸給表を新設",
+          "俸給表の項目を追加"
+        ],
+        "enforcement_date": "20",
+        "penalties": "なし",
+        "purpose": "海事職員の俸給表の改正"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "級 1 224,600 292,200 344,700 424,200 559,900",
+          "級 2 226,800 294,600 347,100 426,700 561,800",
+          "級 3 228,900 296,800 349,800 429,000 ２ 級 537,400",
+          "級 4 231,000 299,100 352,500 431,300 １ 級 406,000",
+          "級 5 233,200 301,600 355,200 ５ 級 408,300",
+          "級 6 235,300 304,000 358,200 ４ 級 324,300",
+          "級 7 237,600 306,400 ３ 級 327,200",
+          "級 8 240,000 308,900 ２ 級 277,100",
+          "級 9 242,400 １ 級 280,100",
+          "級 10 244,800 216,400 282,900",
+          "俸給月額 1 220,900 288,500 341,700 424,200",
+          "俸給月額 2 223,100 291,000 344,400 426,700",
+          "俸給月額 3 225,200 293,200 347,400 429,000",
+          "俸給月額 4 227,300 295,600 350,300 431,300",
+          "俸給月額 5 229,500 298,200 353,400",
+          "級 11 361,000",
+          "級 12 311,200"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "この表は、船舶に乗り組む職員（海事職俸給表(一)の適用を受ける者を除く。）で人事院規則で定めるもの に適用する。"
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "",
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "この表は、高等専門学校に準ずる教育施設で人事院の指定するものに勤務し、職業に必要な技術の教授を行う職員その他の職員で人事院規則で定めるものに適用する。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "再任用職員以外の職員に適用する"
+      },
+      {
+        "changes": [
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "医療職俸給表(二)の級額"
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "180,000円以下",
+          "180,000円超え"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "この表は、病院、療養所、診療所等に勤務する薬剤師、栄養士その他の職員で人事院規則で定めるものに適用する。"
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "任期付研究員法の第三条第一項の規定により任期を定めて採用された職員を含む。以下「管理監督職員等」という。",
+          "給与法第二十条中「第六条」とあるのは「任期付研究員法第七条」とする。",
+          "給与法第二十一条第一項中「この法律」とあるのは「この法律及び任期付研究員法第七条」とする。"
+        ],
+        "enforcement_date": "令和元年四月一日より適用",
+        "penalties": "特定の罰則はなし",
+        "purpose": "一般職の任期付研究員の採用、給与及び勤務時間の特例に関する法律（平成九年法律第六十五号）について改正"
+      },
+      {
+        "changes": [
+          "一般職給与法第十九条の四第二項中「百分の百二十」とあるのは「百分の百六十二・五」とし、同条第五項において人事院規則で定められる。",
+          "一般職給与法第十九条の四第二項中「百分の百二十」とあるのは「百分の百六十五」とし、同条第五項において人事院規則で定められる。",
+          "一般職給与法第二十条中「第六条」とあるのは「任期付職員法第七条」とする。",
+          "一般職給与法第二十一条第一項中「この法律」とあるのは「この法律及び任期付職員法第七条」とする。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "特別職の職員の給与に関する法律の一部を改正する法律"
+      }
+    ],
+    "total_chunks": 36
+  }
+}

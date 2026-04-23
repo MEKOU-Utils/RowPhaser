@@ -1,0 +1,21 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "Gemini API Error: {\"code\":429,\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"20s\"}],\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 20.224357611s.\",\"status\":\"RESOURCE_EXHAUSTED\"}"
+  },
+  "group_id": "sign-language_sign-language",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "手話に対する理解の促進及び手話の普及は、手話が独自の文法を持つ一つの言語であるという認識の下、一人一人が相互に人格と個性を尊重し合いながら、社会を構成する一員として社会、経済、文化その他あらゆる分野の活動に参画する機会が確保される共生社会の実現を旨として行われなければならない。",
+          "都は、この条例の目的を達成するため、前条の基本理念にのっとり、手話を必要とする者の意思疎通を行う権利を尊重し、特別区及び市町村その他の関係機関と連携して、手話に対する理解の促進、手話の普及その他の手話を使用しやすい環境の整備を行うものとする。"
+        ],
+        "enforcement_date": "本常都たんにちた　行昨日今百四今月一曜ぴ号",
+        "penalties": "",
+        "purpose": "ろう者、難聴者、中途失聴者など手話を必要とする者の意思疎通を行う権利が尊重され、安心して生活することができる共生社会の実現に寄与することを目的とする。"
+      }
+    ],
+    "total_chunks": 1
+  }
+}

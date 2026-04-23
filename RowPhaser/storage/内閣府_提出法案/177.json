@@ -1,0 +1,113 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "Gemini API Error: {\"code\":429,\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"26s\"}],\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 26.36311321s.\",\"status\":\"RESOURCE_EXHAUSTED\"}"
+  },
+  "group_id": "177",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "id": "text1",
+        "token_type": "PLAIN_TEXT"
+      },
+      {
+        "message": "改正案"
+      },
+      {
+        "changes": [
+          "開示請求があったときは、開示請求に係る行政文書に次の各号に掲げる情報（以下「不開示情報」という。）のいずれかが記録されている場合を除き、開示請求者に対し当該行政文書を開示しなければならない。",
+          "個人に関する情報であって、当該情報に含まれる氏名、生年月日その他の記述等により特定の個人を識別することができるもの（他の情報と照合することにより、特定の個人を識別することができることとなるものを含む。）又は特定の個人を識別することはできないが、公にすることにより、なお個人の権利利益を害するおそれがあるもの。",
+          "当該個人が行政機関に置かれた審議会その他の合議制の機関又は行政機関において開催された専門的知識を有する者等を構成員とする懇談会その他の会合において意見の表明又は説明を行った場合において、当該情報が当該意見表明又は説明に係る情報であるときは、当該個人の氏名及び当該意見表明又は説明の内容に係る部分（当該個人の権利利益を保護するため当該氏名を公にしないことが必要であると認められる場合にあっては、当該意見表明又は説明の情報又は事業を営む個人の当該事業に関する情報であって、公にすることにより当該法人等又は当該個人の権利、競争上の地位その他正当な利益を害するおそれがあるもの。ただし、人の生命、健康、生活又は財産を保護するため、公にすることが必要であると認められる情報を除く。",
+          "公にすることにより、国の安全が害されるおそれ、他国若しくは国際機関との信頼関係が損なわれるおそれ又は他国若しくは国際機関との交渉上不利益を被るおそれがあると行政機関の長が認めることにつき相当の理由がある情報",
+          "公にすることにより、犯罪の予防、鎮圧又は捜査、公訴の維持、刑の執行その他の公共の安全と秩序の維持に支障を及ぼすおそれがあると行政機関の長が認めることにつき十分な理由がありるとき"
+        ],
+        "changes-note": "この法律は、独立行政法人等情報公開法と地方公務員法の規定に基づくものであり、国民が行政機関の保有する情報を開示することを促進し、行政の透明性を確保することが目的である。",
+        "purpose": "この法律は、国民主権の理念にのっとり、行政文書の開示を請求する権利につき定めること等により、行政機関の保有する情報の一層の公開を図り、もって政府の有するその諸活動を国民に説明する責務が全うされるようにするとともに、国民の的確な理解と批判の下にある公正で民主的な行政の推進に資することを目的とする。"
+      },
+      {
+        "changes": [
+          "開示請求に係る行政文書の全部又は一部を開示しないときは、開示をしない旨の決定をした上で、その旨を書面により通知すること。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "情報公開法令"
+      },
+      {
+        "changes": [
+          "開示請求をする者又は行政文書の開示を受ける者の義務",
+          "情報公開・個人情報保護審査会への諮問",
+          "裁判所による処分の特例"
+        ],
+        "enforcement_date": "令和元年六月十七日から施行される",
+        "penalties": "当該不服申立てに係る行政文書の全部を開示することとされた場合",
+        "purpose": "不服申立てに関する規定"
+      },
+      {
+        "changes": [
+          "独立行政法人は、開示請求があったときは、開示請求に係る法人文書を開示しなければならない。",
+          "ただし、当該開示請求が権利の濫用又は公の秩序若しくは善良の風俗に反すると認められる場合には、この限りでない。",
+          "不開示情報であって、公にすることにより、特定の個人を識別することができるものや、その特定の個人を識別することはできないが、公にすることが必要であると認められる情報を除く。",
+          "独立行政法人は、開示請求に係る法人文書を開示しなければならない。ただし、当該不開示情報が記録されている部分を区分して除くことが容易であるときは、この限りでない。"
+        ],
+        "enforcement_date": "2007年5月24日",
+        "penalties": "なし",
+        "purpose": "独立行政法人等の保有する情報の公開に関する法律は、国民主権の理念にのっとり、法人文書の開示を請求する権利および独立行政法人等の諸活動に関する情報の提供について定めることにより、独立行政法人の保有する情報の一層の公開を図り、そのための措置を講じることを目的とする。"
+      },
+      {
+        "changes": [
+          "開示をしない旨の決定をすること",
+          "開示請求者に対し、当該決定の根拠となる法律の条項及びその理由を記載すること"
+        ],
+        "enforcement_date": "第十条",
+        "penalties": "",
+        "purpose": "法人の文書の保有を除く"
+      },
+      {
+        "changes": [
+          "独立行政法人の組織・業務・財務に関する基礎的な情報",
+          "独立行政法人の組織・業務・財務についての評価及び監査に関する情報",
+          "政令で定める法人に関する基礎的な情報"
+        ],
+        "enforcement_date": "施行日: 不明",
+        "penalties": "記録した文書、図画又は電磁的記録を作成しないこと",
+        "purpose": "独立行政法人等は、政令で定めるところにより、その保有する情報であって政令で定めるものを記録した文書、図画又は電磁的記録を作成し、適時に、かつ、国民が利用しやすい方法により提供するものとする。"
+      },
+      {
+        "changes": [
+          "Notwithstanding the foregoing, if it is easy to exclude the part that falls under one of the items listed in the following items, only the excluded part shall be disclosed.",
+          "① When disclosure would harm national security, international relations, or hinder negotiations with foreign countries or international organizations.",
+          "② When disclosure would interfere with crime prevention, suppression, investigation, prosecution, execution of punishment, or maintenance of public safety and order."
+        ],
+        "purpose": "独立行政法人等の保有する個人情報の保護に関する法律"
+      },
+      {
+        "changes": [
+          "総務大臣又は都道府県の選挙管理委員会は、開示請求者に対し、第六項の規定により提出された少額領収書等の写し（同項ただし書に規定する同一の少額領収書等の写しが既に提出されている場合にあつては、当該少額領収書等の写し）（当該少額領収書等の写しに行政機関の保有する情報の公開に関する法律（平成十一年法律第四十二号）第五条に規定する不開示情報が記録されていれば、当該不開示情報が記録されている部分を除く。）を開示しなければならない。"
+        ],
+        "penalties": [
+          "One year or less of imprisonment, or a fine of 50,000 yen or less."
+        ],
+        "purpose": "人が独立行政法人等において開催された専門的知識を有する者等を構成員とする懇談会その他の会合において意見の表明又は説明を行った場合において、当該情報が当該意見表明又は説明に係る情報であるときは、当該情報のうち、当該個人の氏名及び当該意見表明又は説明の内容に係る部分（当該個人の権利利益を保護するため当該氏名を公にしないことが必要であると認められる場合にあっては、当該意見表明又は説明の内容に係る部分）に関する情報又は開示請求者以外の事業を営む個人の当該事業に関する情報であって、次に掲げるもの。ただし、人の生命、健康、生活又は財産を保護するため、開示することが必要であると認められる情報を除く。"
+      },
+      {
+        "changes": [
+          "少額領収書等についての開示請求の手続き",
+          "行政機関の保有する情報の公開に関する法律の改正"
+        ],
+        "enforcement_date": "令和元年四月一日",
+        "penalties": "行政事件訴訟法に基づく抗告訴訟や不服申立てに対する裁決若しくは決定の取消しを求める訴訟",
+        "purpose": "政治資金規正法に基づく情報の公開に関する法律"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      }
+    ],
+    "total_chunks": 12
+  }
+}

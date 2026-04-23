@@ -1,0 +1,25 @@
+{
+  "targets": [
+    {
+      "site_name": "内閣府_提出法案",
+      "base_url": "https://www.cas.go.jp/jp/houan/index.html",
+      "crawl_pattern": "houan",
+      "max_depth": 2,
+      "target_files": ["sinkyu", "shinkyu", "新旧", "対照表"]
+    },
+    {
+      "site_name": "東京都_議案",
+      "base_url": "https://www.gikai.metro.tokyo.lg.jp/bill/",
+      "crawl_pattern": "bill",
+      "max_depth": 3,
+      "target_files": ["gaiyou", "shiryo", "概要", "資料", "議案", "条例", "改正", "請願", "報酬", "予算", "決算", "定例会", "臨時会", "特別会", "常任委員会", "特別委員会", "予算特別委員会", "決算特別委員会", "議会運営委員会"]
+    },
+    {
+      "site_name": "北海道議会_議案",
+      "base_url": "https://www.gikai.pref.hokkaido.lg.jp/g議案のページ/",
+      "crawl_pattern": "gikai",
+      "max_depth": 3,
+      "target_files": ["sinkyu", "shinkyu", "新旧", "概要"]
+    }
+  ]
+}

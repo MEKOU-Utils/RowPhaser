@@ -1,0 +1,378 @@
+{
+  "analysis_status": "Llama_Only",
+  "gemini_review": {
+    "error": "Gemini API Error: {\"code\":429,\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateContentInputTokensPerModelPerMinute-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"},{\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-2.0-flash\"},\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"54s\"}],\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\\nPlease retry in 54.674944395s.\",\"status\":\"RESOURCE_EXHAUSTED\"}"
+  },
+  "group_id": "195",
+  "llama_analysis": {
+    "chunks": [
+      {
+        "changes": [
+          "国の給与支払いに関しては、その額の百分の八十七を乗じて得た額とする。",
+          "附則第二十一項の規定に基づく計算方法を適用する。"
+        ],
+        "enforcement_date": "施行日（法律第百十五号による改正後の国家公務員退職手当法第十二条第一項による定めに従い、国営企業等ごとに政令で定める範囲を超えない範囲内において指定する日）",
+        "penalties": "",
+        "purpose": "国籍を持たない外国人労働者に係る退職手当に関する特例"
+      },
+      {
+        "changes": [
+          "本角を溬い、巣と保を箙なきたれ",
+          "有可私ですを某い、一気と巣と保を箙なきたれ"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "特定退職に係る退職手当（先の退職手当」という。）の額の計算の基礎となった基礎在職期間を含むものとする。",
+          "再任用職員が支給を受けた先の退職手当の額と当該先の退職手当の支給を受けた日の翌日から退職した日の前日までの期間に係る利息に相当する額を合計した額",
+          "国家公務員退職手当法第十四条第一項の規定による処分（先の退職手当の全部を支給しないこととするものに限る。）又は同法第十五条第一項の規定による処分（先の退職手当の全部の返納を命ずるものに限る。）が行われたときは、適用しない。",
+          "再任用職員が退職し、まだ当該退職に係る退職手当（その額を第三項本文の規定により計算するものに限る。次項及び第七項において同じ。）の額が支払われていない場合において、先の退職手当に関し国家公務員退職手当法第十三条第一項から第三項までの規定による処分が行われたときは、当該退職に係る同法第十一条第二号に規定する退職手当管理機関（次項及び第七項において単に「退職手当管理機関」という。）は、当該処分を受けている者に対し、これらの規定による場合に準じて、第三項本文の規定により計算した額から同項第三号に掲げる額を控除して得た額（以下この条において「特例加算額」という。）の支払を差し止める処分を行うものとする。この場合において、先の退職手当に関し同法第十三条第一項から第三項までの規定による処分が取り消されたときは、当該特例加算額の支払を差し止める処分も取り消すものとする。"
+        ],
+        "enactment": "法律第百八十二号",
+        "purpose": "再任用職員が退職した場合におけるその者に対する国家公務員退職手当法第二条の四の規定による退職手当について"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "data": {
+          "source": [
+            " ",
+            "",
+            ""
+          ],
+          "text": "\n\n  10 \n\n"
+        },
+        "timestamp": 0,
+        "version": 1
+      },
+      {
+        "changes": [
+          "研究員調整手当、地域手当、広域異動手当の月額計算方法が変更される",
+          "特定管理職員に適用される給与額が変更される"
+        ],
+        "enforcement_date": "施行日:不明",
+        "penalties": "勤勉手当減額対象額を超える給与は支払われず、不足分については補償される",
+        "purpose": "勤勉手当の減額対象額について"
+      },
+      {
+        "changes": [
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": " "
+      },
+      {
+        "changes": [
+          "impossible text",
+          "再任 用職 員以 外の 職員 69 68 67 66 65 64 63 62 61 60 59 58 57 56 55 54 53 52 51 50 49 48 47 46 45 44 43 42 41",
+          "再任 用職 員以 外の 職員 70"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "再任用職員以外の職員に適用する。",
+          "１級の17号俸を受ける職員のうち、新たにこの表の適用を受けることとなした職員で人事院規則で定めるものの俸給月額は、この表の額にかかわらず、183,800円とする。"
+        ],
+        "enforcement_date": "不明",
+        "penalties": "なし",
+        "purpose": "税務職俸給表（第六条関係）"
+      },
+      {
+        "changes": [
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "再任用職員とは、一定期間の間、退職した後にその職務に復帰すること。",
+          "再任用職員は、その再任の条件について規定する必要がある。"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "再任用職員の定義を追加"
+      },
+      {
+        "changes": [
+          " ",
+          " "
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": " "
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "impossible text",
+          "impossible text"
+        ],
+        "enforcement_date": "impossible text",
+        "penalties": "impossible text",
+        "purpose": "impossible text"
+      },
+      {
+        "changes": [
+          "教育職俸給表",
+          "改正教育職俸給表"
+        ],
+        "enforcement_date": "なし",
+        "penalties": "なし",
+        "purpose": "この表は、船舶に乗り組む職員（海事職俸給表(一)の適用を受ける者を除く。）で人事院規則で定めるもの に適用する。"
+      },
+      {
+        "changes": [
+          "61 401,100 399,600 530,100 529,200 331,800 437,300 436,300 330,700 403,200 402,100",
+          "64 333,800 332,700 63 66 531,900 531,000 65 439,200 534,000 533,200 438,300 441,600 440,600"
+        ],
+        "enforcement_date": "なし",
+        "penalties": "なし",
+        "purpose": "再任 用職 員以 外の 職員"
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          " ",
+          " "
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": " "
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "行政の特定の分野における高度の専門的な知識経験に基づく調査、研究、情報の分析等を行うこと により、政策の企画及び立案等を支援する業務に従事する職員で人事院規則で定めるものに適用する。",
+          "一般職の職員の給与に関する法律（昭和二十五年法律第九十五号）（第二条関係）"
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": "この表は、障害者支援施設、児童福祉施設等で人事院の指定するものに勤務し、入所者の指導、保育、介護 等の業務に従事する職員で人事院規則で定めるものに適用する。"
+      },
+      {},
+      {},
+      {
+        "changes": [
+          "",
+          ""
+        ],
+        "enforcement_date": "",
+        "penalties": "",
+        "purpose": ""
+      },
+      {
+        "changes": [
+          "給与法第十九条の四第二項中 '百分の百二十二・五' とあるのは '百分の百七十' となり、同条第五項において人事院規則で定めることとされている事項については政令で定めるものとする",
+          "一般職給与法附則第八項により給与が減ぜられて支給される検察官等に対する第七条第二項の適用について、同項中 '第十九条' とあるのは '附則第十項' とする",
+          "一般職の職員の給与に関する法律附則第八項により給与が減ぜられて支給される職員に対する第二十条第三項の適用について、同項中 '第十九条' とあるのは '附則第十項' とする"
+        ],
+        "effective_date": null,
+        "purpose": "一般職の職員の給与に関する法律の一部を改正する法律"
+      },
+      {
+        "changes": [
+          "職員（以下「一般職の職員」という。）の例による。",
+          "ただし、一般職給与法とは別に、秘書官の俸額については政令で定めるものとする。",
+          "職員（以下「一般職の職員」という。）の例による。ただし、一般職給与法とは別に、地域手当、通勤手当については政令で定めるものとする。",
+          "同条第五項において人事院規則で定めることとされている事項については、政令で定めるものとする。"
+        ],
+        "enforcement_date": "昭和二十四年六月一日から適用開始",
+        "penalties": "なし",
+        "purpose": "職給与法第十九条の四第二項中「百分の百二十二・五」とあるのは「百分の百三十七・五」とする。"
+      }
+    ],
+    "total_chunks": 44
+  }
+}
